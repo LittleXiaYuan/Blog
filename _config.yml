@@ -136,6 +136,28 @@ theme_config:
     stackoverflow: https://stackoverflow.com/users/27791605/xiayuanowo || stack-overflow
   experiments:
     antiFakeWebsite: false
+  waline:
+    enable: true
+    serverURL: "https://comment-delta-neon.vercel.app/"
+    lang: "zh-CN"
+    locale: {}
+    emoji:
+      - https://unpkg.com/@waline/emojis@1.0.1/weibo
+      - https://unpkg.com/@waline/emojis@1.0.1/alus
+      - https://unpkg.com/@waline/emojis@1.0.1/bilibili
+      - https://unpkg.com/@waline/emojis@1.0.1/qq
+      - https://unpkg.com/@waline/emojis@1.0.1/tieba
+      - https://unpkg.com/@waline/emojis@1.0.1/tw-emoji
+    meta:
+      - nick
+      - mail
+      - link
+    requiredMeta:
+      - nick
+      - mail
+    wordLimit: 0
+    pageSize: 10
+    pageview: true
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
